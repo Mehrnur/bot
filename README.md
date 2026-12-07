@@ -1,0 +1,2 @@
+# bot
+bu bot uchun
